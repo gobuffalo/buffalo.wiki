@@ -2,7 +2,7 @@
 
 
 ## Colombia
-  * [Wawandco](https://wawand.co) - [github](https://github.com/wawandco)
+  * [Wawandco](https://wawand.co)
 
 
 
