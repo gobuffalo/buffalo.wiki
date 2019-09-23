@@ -1,11 +1,12 @@
-# # Companies currently using Buffalo throughout the world
+# Companies currently using Buffalo throughout the world
 
 
-## ## Colombia
+## Colombia
   * [Wawandco](https://wawand.co) - [github](https://github.com/wawandco)
 
 
-## ## United States
+
+## United States
   * [GopherGuides](https://www.gopherguides.com/)  
   * [Papercall.io](https://www.papercall.io/) 
 
