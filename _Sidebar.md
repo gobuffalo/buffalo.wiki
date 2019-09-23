@@ -1,1 +1,0 @@
-![](https://gobuffalo.io/assets/images/logo_med.png)
